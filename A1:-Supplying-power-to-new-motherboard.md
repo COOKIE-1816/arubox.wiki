@@ -1,0 +1,4 @@
+To make everything work, you need to supply power to motherboard. Please note if you have Arduino Uno and Mega boards together, you cannot deliver power greater than 9 volts. I recommend you to work with 5 volts.
+
+# Selecting good power supply
+Selecting good power supply is a good idea to do right now. It needs to have DC 5-9 Volts output. I used [HW-131 Module](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiEheLi6fT2AhVD6aQKHengBD8QFnoECAwQAQ&url=https%3A%2F%2Fwww.amazon.co.uk%2FSupply-Module-Breadboard-HW-131-Arduino%2Fdp%2FB07XYW1ZZW&usg=AOvVaw0DjQZSsXfk4fMsERTeaRdF). Now you have to place it correctly on a breadboard or connect it with cables. You need to deliver power to + and - strips on both south  and west side of breadboard
